@@ -5,7 +5,8 @@ period: '2023'
 themes:
 - open-innovation
 keywords: [data-literacy, digital-literacy]
-projects: []
+projects:
+- tac-technology-ambient-competencies []
 link: ''
 thumb: ''
 source: CV

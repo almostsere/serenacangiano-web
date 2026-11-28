@@ -7,30 +7,31 @@ funder: Innocheque
 amount: CHF 15k
 role: PI
 keywords: [digital-fabrication, robotics, health-and-care, participatory-design, open-innovation]
-partners:
-- "Veragouth-Xilema SA"
+partners: ["Veragouth-Xilema SA"]
 thumb: innocheque-veragouth-robotics/cover.webp
 link: ''
 featured: false
 published: true
 ---
-A co-design laboratory with a Ticino company to rethink its production processes with collaborative robotics.
+A three-day co-design laboratory with a Ticino timber-construction company to explore how a robot arm could support, not replace, its craftspeople.
 
 <!--more-->
 
 ## The question
 
-[DA COMPLETARE: cosa produce Veragouth-Xilema e quale processo volevate trasformare]
+How can small and medium-sized companies use automation without losing the customisation of made-to-measure work? Veragouth-Xilema works in prefabricated timber construction and bespoke joinery. Together we asked how to give new generations of craftspeople digital tools that strengthen their work, and how to co-design workflows that combine robots and human skills.
 
 ## What we did
 
-A preliminary study funded by Innosuisse, run as a co-design laboratory on robotic production processes in five sessions with the company. [DA COMPLETARE: verificare "cinque sessioni" e i risultati]
+In September 2024 eight people from the company, including CNC operators, designers, technicians and managers, worked for three days at FabLab SUPSI. We chose a real process, spray painting: repetitive, yet full of variation. Participants mapped the current and future painting workflow on a shared board, first sprayed by hand with an airbrush, then designed patterns in Rhinoceros and Grasshopper and produced them with a KUKA KR6 robot arm on birch plywood. The final session redesigned the workflow with the robot in some steps and people in others.
 
 ## My role
 
-Principal investigator. Innosuisse innovation cheque, CHF 15k; final report June 2025.
+Principal investigator. Innosuisse innovation cheque, CHF 15k; final report June 2025. With Marco Lurati (FabLab), Ivan Brugnetti (SUPSI robotics laboratory) and Filippo Schenker (SUPSI Earth Sciences).
 
 ## Outcomes
 
-- Preliminary study and final report to Innosuisse (2025)
-- [DA COMPLETARE: prototipo, prossimi passi con l'azienda]
+- A first robotic painting workflow and a proof of concept on plywood panels
+- A transferable three-step workshop toolkit for co-design with companies: workflow mapping, simplified parametric tools, shared technical experiments
+- Basic robot-programming skills for the company team, including participants without a technical background
+- The company's interest in extending robotics to other departments

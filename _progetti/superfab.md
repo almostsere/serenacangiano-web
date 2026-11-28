@@ -1,36 +1,38 @@
 ---
-title: "SUPERFAB: Undisciplined Robotics"
-period: '2021–2022'
+title: "SUPERFAB: Undisciplined Robots"
+period: '2022'
 status: funded          # funded | commissioned | in-review | not-funded | self-initiated
 themes: [open-innovation]
 funder: SUPSI internal research program
 amount: CHF 50k
 role: PI
 keywords: [digital-fabrication, robotics, open-innovation, design-education]
-partners: []
+partners: ["Arduino", "ETH Zurich, Gramazio Kohler Research", "SUPSI DTI"]
 thumb: superfab/cover.webp
 link: ''
 featured: false
 published: true
 ---
-Undisciplined robotics: opening industrial robots to designers, artists and students outside engineering.
+A summer school and a conference to open industrial robotics to designers, architects and artists, using waste materials and open-source tools.
 
 <!--more-->
 
 ## The question
 
-[DA COMPLETARE: cosa significa "undisciplined robotics" per te, in 2–3 frasi]
+Industrial robot arms are usually confined to engineering and production lines. What happens when design, architecture and art students learn to program them, and use them for sustainable fabrication with waste materials?
 
 ## What we did
 
-A national summer school in robotics (SuperFab, 2021, about 40 hours) and the SuperFabrication workshop (2022), using the FabLab's robotic arm with its other machines. [DA COMPLETARE: partecipanti, progetti realizzati]
+SUPERFAB was the summer school of the SUPSI Department of Environment, Construction and Design, held at FabLab SUPSI on 18–22 July 2022. Preparation included a map of robotic applications in design and construction, research on waste materials and binders with the conservation and restoration programme, and six free Grasshopper courses to configure the FabLab's KUKA KR6 robot arm. The school ran three parallel workshops: *Sustainable Programmed Fabrication* with waste materials; *Making Creative Machines* with Arduino; and robotic processes for architecture with the open-source COMPAS framework, with ETH Zurich. On 20 July the conference *Undisciplined Robots* brought together speakers from SUPSI, USI, Arduino, FHNW, ETH Zurich and ECAL.
 
 ## My role
 
-Principal investigator and organiser. SUPSI internal funding, CHF 50k, 2022.
+Principal investigator and organiser; I opened the school and the conference. SUPSI internal funding, CHF 50k. Team: Marco Lurati and Erika Saretta (Grasshopper courses).
 
 ## Outcomes
 
-- SuperFab Summer School in Robotics (2021)
-- SuperFabrication Workshop (2022)
-- The robotics line continued in the Innocheque with Veragouth-Xilema (2024) and in Tuftbot, the robotic tufting system of LAUDS Factories (2026)
+- Summer school: three workshops, 21 participants among MAInD students, other SUPSI students, a USI doctoral candidate and external professionals
+- Conference *Undisciplined Robots*, 20 July 2022
+- Six short Grasshopper courses for the robot arm, now part of the FabLab inductions
+- A robot arm sponsored by Universal Robots
+- The robotics line continued in Superfabricator with Veragouth-Xilema (2024) and in Tuftbot within LAUDS Factories (2026)

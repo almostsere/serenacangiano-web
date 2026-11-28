@@ -1,7 +1,7 @@
 ---
 title: SuperFab, robotics summer school
 type: summer-school
-period: '2021'
+period: '2022'
 themes:
 - open-innovation
 keywords: [robotics, design-education]
@@ -16,4 +16,4 @@ source: CV
 published: true
 institution: SUPSI
 ---
-Robotics summer school.
+Robotics summer school at FabLab SUPSI, 18–22 July 2022, with three workshops and the conference *Undisciplined Robots*.
