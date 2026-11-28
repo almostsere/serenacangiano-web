@@ -1,6 +1,6 @@
 ---
 title: "Tracing Interactions"
-period: ''
+period: '2026–'
 status: in-review          # funded | commissioned | in-review | not-funded | self-initiated
 themes: [ai-public-space, editorial-curatorial]
 funder: SNSF Agora / Cogito Foundation / HEK-Tezos Foundation / DECS Ticino
