@@ -9,7 +9,7 @@ role: PI
 keywords: [artificial-intelligence, open-innovation, design-education]
 partners: ["SAMT Scuola Arte e Mestieri, Trevano", "IDSIA USI-SUPSI"]
 thumb: machine-learning-school-camp/cover.webp
-link: https://www.ml-camp.supsi.ch
+link: https://ml-school.netlify.app/
 featured: false
 published: true
 ---
@@ -32,7 +32,7 @@ Project leader, with Lorenzo Romagnoli and Matteo Loglio. Gebert Rüf Stiftung, 
 ## Outcomes
 
 - A tested camp format that other vocational schools can reproduce
-- [Project website](https://www.ml-camp.supsi.ch/) and [open instructable](https://www.ml-camp.supsi.ch/risorse/) in Italian, English, German and French
+- [Project website](https://ml-school.netlify.app/) with the [resources and open instructable](https://ml-school.netlify.app/risorse) and the [students' projects](https://ml-school.netlify.app/progetti)
 - Student evaluation: almost half wanted to study ML at school or develop their own idea
 - [Impact video](https://www.youtube.com/watch?v=pFM0cuoCYNs) on YouTube
 - Press: [*L'intelligenza artificiale nei progetti di 23 giovani ticinesi*](https://www.laregione.ch/rubriche/tecnologia/1377582/l-intelligenza-artificiale-nei-progetti-di-23-giovani-ticinesi), laRegione, 27 June 2019
