@@ -32,7 +32,7 @@ Principal investigator and organiser; I opened the school and the conference. SU
 ## Outcomes
 
 - Summer school: three workshops, 21 participants among MAInD students, other SUPSI students, a USI doctoral candidate and external professionals
-- Conference *Undisciplined Robots*, 20 July 2022
+- Conference *Undisciplined Robots*, 20 July 2022 ([programme and speakers](https://fablabsupsi.notion.site/SUPERFAB-Summer-School-Conference-and-Panel-83b85cb1fd3d4106b831019bf77d2413))
 - Six short Grasshopper courses for the robot arm, now part of the FabLab inductions
 - A robot arm sponsored by Universal Robots
 - The robotics line continued in Superfabricator with Veragouth-Xilema (2024) and in Tuftbot within LAUDS Factories (2026)
