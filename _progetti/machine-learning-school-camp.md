@@ -1,9 +1,9 @@
 ---
 title: "Machine Learning @School Camp"
-period: '2019'
+period: '2019–2020'
 status: funded          # funded | commissioned | in-review | not-funded | self-initiated
 themes: [ai-public-space, open-innovation]
-funder: Gebert Rüf Stiftung, Techentrepreneurs
+funder: Gebert Rüf Stiftung, Education Pioneers programme
 amount: CHF 24k
 role: PI
 keywords: [artificial-intelligence, open-innovation, design-education]
@@ -27,11 +27,12 @@ From 24 to 27 June 2019, 23 students and their teachers from the informatics sec
 
 ## My role
 
-Project leader, with Lorenzo Romagnoli and Matteo Loglio. Gebert Rüf Stiftung, Techpreneurs programme (project GRS029/19).
+Project leader, with Lorenzo Romagnoli and Matteo Loglio. Gebert Rüf Stiftung, Education Pioneers programme, project GRS-029/19, CHF 24,000, May 2019 – February 2020 ([project page](https://www.grstiftung.ch/de/die-foerderung/portfolio~grs-029-19~.html)).
 
 ## Outcomes
 
 - A tested camp format that other vocational schools can reproduce
-- Open instructable in Italian, English, German and French, on ml-camp.supsi.ch
+- [Project website](https://www.ml-camp.supsi.ch/) and [open instructable](https://www.ml-camp.supsi.ch/risorse/) in Italian, English, German and French
 - Student evaluation: almost half wanted to study ML at school or develop their own idea
-- Press coverage in *La Regione*
+- [Impact video](https://www.youtube.com/watch?v=pFM0cuoCYNs) on YouTube
+- Press: [*L'intelligenza artificiale nei progetti di 23 giovani ticinesi*](https://www.laregione.ch/rubriche/tecnologia/1377582/l-intelligenza-artificiale-nei-progetti-di-23-giovani-ticinesi), laRegione, 27 June 2019
