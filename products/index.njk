@@ -1,0 +1,8 @@
+---
+layout: base.njk
+title: Products
+permalink: /products/
+---
+<h1>Products</h1>
+<p class="lead">From education to market: kits, games and prototypes born in research and teaching.</p>
+<ul class="cards">{% for item in collections.prodotti %}{% include "card.njk" %}{% endfor %}</ul>

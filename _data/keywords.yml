@@ -1,0 +1,72 @@
+nota: Parole chiave per aggregare i contenuti. Assegnate in automatico; da rivedere
+  scheda per scheda. I temi A-D restano nella tassonomia.
+keywords:
+  open-hardware:
+    label_en: Open hardware
+    schede: 11
+  digital-fabrication:
+    label_en: Digital fabrication
+    schede: 24
+  robotics:
+    label_en: Robotics
+    schede: 9
+  kits-and-toys:
+    label_en: Kits and toys
+    schede: 9
+  playful-learning:
+    label_en: Playful learning
+    schede: 8
+  computational-thinking:
+    label_en: Computational thinking
+    schede: 8
+  data-literacy:
+    label_en: Data literacy
+    schede: 8
+  digital-literacy:
+    label_en: Digital literacy
+    schede: 12
+  artificial-intelligence:
+    label_en: Artificial intelligence
+    schede: 33
+  multimodal-interaction:
+    label_en: Multimodal interaction
+    schede: 8
+  interaction-design:
+    label_en: Interaction design
+    schede: 21
+  health-and-care:
+    label_en: Health and care
+    schede: 29
+  participatory-design:
+    label_en: Participatory design
+    schede: 13
+  social-innovation:
+    label_en: Social innovation
+    schede: 8
+  open-innovation:
+    label_en: Open innovation
+    schede: 14
+  sustainability:
+    label_en: Sustainability
+    schede: 10
+  programmed-art:
+    label_en: Programmed art
+    schede: 14
+  reenactment-and-archives:
+    label_en: Reenactment and archives
+    schede: 8
+  curation-and-exhibitions:
+    label_en: Curation and exhibitions
+    schede: 30
+  publishing:
+    label_en: Publishing
+    schede: 20
+  design-education:
+    label_en: Design education
+    schede: 51
+  public-space-and-cities:
+    label_en: Public space and cities
+    schede: 11
+  networks-and-community:
+    label_en: Networks and community
+    schede: 26

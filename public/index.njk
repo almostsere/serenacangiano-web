@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Exhibitions and talks
+permalink: /public/
+---
+<h1>Exhibitions and talks</h1>
+<h2>Exhibitions, curatorial and public programmes</h2>
+<ul class="cards">{% for item in collections.mostre %}{% include "card.njk" %}{% endfor %}</ul>
+<h2>Talks and keynotes</h2>
+<ul class="cards">{% for item in collections.talk %}{% include "card.njk" %}{% endfor %}</ul>

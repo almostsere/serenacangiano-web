@@ -1,0 +1,8 @@
+{# Una riga di elenco per qualsiasi scheda #}
+<li class="card">
+  <a href="{{ item.url }}">
+    <span class="card-period">{{ item.data.period | clean }}</span>
+    <span class="card-title">{{ item.data.title | clean }}</span>
+    <span class="card-meta">{% if item.data.type %}{{ item.data.type | label }}{% elif item.data.status %}{{ item.data.status | label }}{% endif %}{% if item.data.funder | clean %} · {{ item.data.funder | clean }}{% endif %}{% if item.data.venue | clean %} · {{ item.data.venue | clean }}{% endif %}</span>
+  </a>
+</li>

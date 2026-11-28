@@ -1,0 +1,36 @@
+---
+layout: base.njk
+---
+<article class="scheda">
+  <p class="kicker">{{ collection_name | collectionLabel }}{% if type %} · {{ type | label }}{% endif %}{% if status %} · {{ status | label }}{% endif %}</p>
+  <h1>{{ title | clean }}</h1>
+  <dl class="facts">
+    {% if period | clean %}<dt>Period</dt><dd>{{ period | clean }}</dd>{% endif %}
+    {% if role | clean %}<dt>Role</dt><dd>{{ role | clean }}</dd>{% endif %}
+    {% if authors %}<dt>Authors</dt><dd>{{ authors }}</dd>{% endif %}
+    {% if venue | clean %}<dt>Published in</dt><dd>{{ venue | clean }}</dd>{% endif %}
+    {% if funder | clean %}<dt>Funding</dt><dd>{{ funder | clean }}{% if amount | clean %}, {{ amount | clean }}{% endif %}</dd>{% endif %}
+    {% if programme | clean %}<dt>Programme</dt><dd>{{ programme | clean }}{% if institution %}, {{ institution }}{% endif %}</dd>{% endif %}
+    {% if place | clean %}<dt>Where</dt><dd>{{ place | clean }}</dd>{% endif %}
+    {% set pp = partners | clean %}{% if pp and pp.length %}<dt>Partners</dt><dd>{{ pp | join(", ") }}</dd>{% endif %}
+    {% if doi %}<dt>DOI</dt><dd><a href="{{ doi }}">{{ doi | replace("https://doi.org/", "") }}</a>{% if open_access %} · Open access{% endif %}</dd>{% endif %}
+    {% if link | clean %}<dt>Link</dt><dd><a href="{{ link }}">{{ link | replace("https://", "") }}</a></dd>{% endif %}
+  </dl>
+  <div class="body">
+{{ content | safe }}
+  </div>
+  {% if citation %}
+  <details class="cite"><summary>Cite</summary><p>{{ citation }}</p></details>
+  {% endif %}
+  <aside class="relations">
+    {% set themeItems = collections.temi | bySlug(themes) %}
+    {% if themeItems.length %}<p><strong>Themes</strong> {% for t in themeItems %}<a href="{{ t.url }}">{{ t.data.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+    {% set projItems = collections.progetti | bySlug(projects) %}
+    {% if projItems.length %}<p><strong>Projects</strong> {% for p in projItems %}<a href="{{ p.url }}">{{ p.data.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+    {% if collection_name == "progetti" %}
+      {% set related = collections.schede | byProject(page.fileSlug) %}
+      {% if related.length %}<h2>Related work</h2><ul class="cards">{% for item in related %}{% include "card.njk" %}{% endfor %}</ul>{% endif %}
+    {% endif %}
+    {% if keywords and keywords.length %}<p class="keywords">{% for k in keywords %}<a href="/keywords/#{{ k }}">{{ k | label }}</a>{% endfor %}</p>{% endif %}
+  </aside>
+</article>

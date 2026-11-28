@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Keywords
+permalink: /keywords/
+---
+<h1>Keywords</h1>
+<p class="lead">All work grouped by keyword. A working view to see how topics cluster across projects, teaching, publications and public programmes.</p>
+{% for key, info in keywords.keywords %}
+  {% set items = collections.schede | byKeyword(key) %}
+  {% if items.length %}
+  <section id="{{ key }}">
+    <h2>{{ key | label }} <span class="count">{{ items.length }}</span></h2>
+    <ul class="cards">{% for item in items %}{% include "card.njk" %}{% endfor %}</ul>
+  </section>
+  {% endif %}
+{% endfor %}

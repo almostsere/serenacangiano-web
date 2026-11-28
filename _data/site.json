@@ -1,0 +1,15 @@
+{
+  "title": "Serena Cangiano",
+  "description": "Design researcher. Digital autonomies and literacies: open-source practices, digital fabrication, co-creation and local AI for design education.",
+  "url": "https://www.serenacangiano.space",
+  "orcid": "https://orcid.org/0000-0002-7972-1833",
+  "sameAs": ["https://orcid.org/0000-0002-7972-1833", "https://digitalautonomies.design"],
+  "nav": [
+    { "label": "Themes", "url": "/themes/" },
+    { "label": "Projects", "url": "/projects/" },
+    { "label": "Teaching", "url": "/teaching/" },
+    { "label": "Publications", "url": "/publications/" },
+    { "label": "Public", "url": "/public/" },
+    { "label": "About", "url": "/about/" }
+  ]
+}

@@ -1,0 +1,24 @@
+node_modules/
+_site/
+.DS_Store
+# Lavoro privato: resta solo sul Mac
+INVENTARIO.csv
+
+# Schede nascoste (published: false): restano solo sul Mac finché non sono confermate.
+# Per pubblicarne una: published: true nella scheda e togli la riga qui sotto.
+_didattica/tesi-antibiogram-simulator.md
+_didattica/tesi-computational-playground.md
+_didattica/tesi-hygiea-women-health-app.md
+_didattica/tesi-kime.md
+_didattica/tesi-okao.md
+_didattica/tesi-sustainable-urban-manufacturing.md
+_mostre/x-maind-diploma-shows.md
+_progetti/accademia-dimitri-website.md
+_progetti/agency-nccr.md
+_progetti/designpv-e-insun.md
+_progetti/diy-biology-diagnosis.md
+_progetti/gridsense-isaac.md
+_progetti/learn-by-making-kits.md
+_progetti/local-ai-design-education.md
+_progetti/oasi-air-quality-device.md
+_progetti/xnature-museum-interaction.md

@@ -1,0 +1,11 @@
+---
+layout: base.njk
+title: Publications
+permalink: /publications/
+---
+<h1>Publications</h1>
+<p class="lead">Selected publications. Full list on <a href="{{ site.orcid }}">ORCID</a>.</p>
+{% for group in collections.pubblicazioni | groupByType %}
+<h2>{{ group[0] | label }}</h2>
+<ul class="cards">{% for item in group[1] %}{% include "card.njk" %}{% endfor %}</ul>
+{% endfor %}

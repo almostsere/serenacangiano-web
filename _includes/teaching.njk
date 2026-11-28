@@ -1,0 +1,13 @@
+---
+layout: base.njk
+---
+<article>
+  <h1>{{ title }}</h1>
+  <div class="body">
+{{ content | safe }}
+  </div>
+  {% for group in collections.didattica | groupByType %}
+    <h2>{{ group[0] | label }}</h2>
+    <ul class="cards">{% for item in group[1] %}{% include "card.njk" %}{% endfor %}</ul>
+  {% endfor %}
+</article>

@@ -1,0 +1,11 @@
+# Finanziatori citati nei progetti (`funder` usa queste chiavi).
+eu:
+  name: European Union
+  programme: "[Horizon Europe / Erasmus+ / ... — da indicare per progetto]"
+  logo: images/@funders/eu.svg
+snf:
+  name: Swiss National Science Foundation
+  logo: images/@funders/snf.svg
+swissuniversities:
+  name: swissuniversities
+  logo: images/@funders/swissuniversities.svg

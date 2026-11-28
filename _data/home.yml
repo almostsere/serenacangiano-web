@@ -1,0 +1,19 @@
+# Home page: il positioning statement e i cinque blocchi del Narrative Profile.
+# Ogni blocco porta alla pagina tema o alla pagina didattica.
+positioning: I am a design researcher, Head of FabLab SUPSI, and faculty and board member of the MA in Interaction Design (MAInD) — a graduate programme I built from the ground up as Program Coordinator since its founding as the MAS in Interaction Design in 2011. My developing framework, *Design for Digital Autonomies and Literacies*, treats digital spaces as sites of learning, care and cultural production, built across a physical-digital lab (FabLab), public space (Intimate Agents, Expo Osaka), editorial space (five edited books) and the learning space I co-founded (MAInD, 280 peer-taught extracurricular credits in FabLab alone). My work joins direct experience of shaping an academic programme's vision and curriculum with editorial and curatorial practice, critical digital research, and a proven capacity to turn research into literacy and disseminate it across institutional, industrial and cultural publics.
+narrative:
+- title: Building a graduate programme
+  text: In 2011 I became Program Coordinator of the MAS in Interaction Design at SUPSI and built its vision, curriculum and activation from zero, together with coordinating the IXD Summer Schools from 2010 to 2018. Today, as faculty and board member of its successor, MAInD, I remain responsible for the transfer from research to education and for developing young researchers and entrepreneurs — the institutional home the four themes below grew out of.
+  link: /teaching/
+- title: Open innovation and digital literacy
+  text: I lead FabLab SUPSI, where fourteen years of open-access machine training have become a peer-taught credit catalogue — 280 extracurricular credits released, by students who learn to teach as they teach others.
+  link: /themes/open-innovation/
+- title: Care, health and participatory data
+  text: I lead design research that turns citizens from data subjects into co-producers of health knowledge — from nine AMR workshops with the Federal Office of Public Health to a forthcoming edited volume with the NCCR director.
+  link: /themes/care-health/
+- title: AI, multimodal interaction and public space
+  text: I design and curate how people meet AI in public — from a robot dog in a Swissnex window in Osaka to a 1989 AI-art festival reactivated as a teaching tool for generative AI today.
+  link: /themes/ai-public-space/
+- title: Editorial and curatorial practice
+  text: 'Research becomes public through five books I have edited since 2015, all open access, and through thirteen years chairing MAInD Expanding Talks — the throughline is always: who learned from this, and through which network did it travel.'
+  link: /themes/editorial-curatorial/

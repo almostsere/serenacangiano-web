@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: About
+permalink: /about/
+---
+<h1>About</h1>
+<div class="body">{{ home.positioning | clean | md | safe }}</div>
+<h2>Positions</h2>
+<ul class="plain">{% for e in cv.employment %}<li>{{ e }}</li>{% endfor %}</ul>
+<h2>Education</h2>
+<ul class="plain">{% for e in cv.education %}<li>{{ e }}</li>{% endfor %}</ul>
+{% for group in collections.ruoli | groupByType %}
+<h2>{{ group[0] | label }}</h2>
+<ul class="cards">{% for item in group[1] %}{% include "card.njk" %}{% endfor %}</ul>
+{% endfor %}
+<p><a href="/products/">Products and ventures</a></p>

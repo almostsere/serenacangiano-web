@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+{% set slug = page.fileSlug %}
+<article class="tema">
+  <p class="kicker">Theme {{ order }}</p>
+  <h1>{{ title }}</h1>
+  <div class="body">
+{{ content | safe }}
+  </div>
+  {% if literacy | clean %}<section class="box"><h2>Literacy</h2><p>{{ literacy | clean | md | safe }}</p></section>{% endif %}
+  {% if dissemination | clean %}<section class="box"><h2>Dissemination</h2><p>{{ dissemination | clean | md | safe }}</p></section>{% endif %}
+
+  {% set proj = collections.progetti | byTheme(slug) | byStatus("funded", "commissioned") %}
+  {% if proj.length %}<h2>Projects</h2><ul class="cards">{% for item in proj %}{% include "card.njk" %}{% endfor %}</ul>{% endif %}
+
+  {% set waiting = collections.progetti | byTheme(slug) | byStatus("in-review", "not-funded", "self-initiated") %}
+  {% if waiting.length %}<h2>Ideas in progress</h2><p class="note">Proposals under review, not funded, or self-initiated: where the research is heading.</p><ul class="cards">{% for item in waiting %}{% include "card.njk" %}{% endfor %}</ul>{% endif %}
+
+  {% for name in ["pubblicazioni", "didattica", "mostre", "talk", "prodotti"] %}
+    {% set items = collections[name] | byTheme(slug) %}
+    {% if items.length %}<h2>{{ name | collectionLabel }}</h2><ul class="cards">{% for item in items %}{% include "card.njk" %}{% endfor %}</ul>{% endif %}
+  {% endfor %}
+</article>

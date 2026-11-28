@@ -1,0 +1,11 @@
+---
+layout: base.njk
+title: Themes
+permalink: /themes/
+---
+<h1>Themes</h1>
+<section class="narrative">
+{% for t in collections.temi | sort(false, false, "data.order") %}
+  <a class="block" href="{{ t.url }}"><h2>{{ t.data.order }}. {{ t.data.title }}</h2><p>{{ t.data.short | clean }}</p></a>
+{% endfor %}
+</section>

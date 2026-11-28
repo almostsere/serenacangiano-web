@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title and page.url != "/" %}{{ title | clean }} — {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ (description or site.description) | clean }}">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="me" href="{{ site.orcid }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"{{ site.orcid }}","name":"{{ site.title }}","url":"{{ site.url }}","jobTitle":"Design researcher","sameAs":{{ site.sameAs | json | safe }}}</script>
+</head>
+<body{% if hidden %} class="is-draft"{% endif %}>
+<header class="site-header">
+  <a class="site-name" href="/">{{ site.title }}</a>
+  <nav>
+    {% for item in site.nav %}<a href="{{ item.url }}"{% if page.url and page.url.startsWith(item.url) and item.url != "/" %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+  </nav>
+</header>
+<main>
+{% if hidden %}<p class="draft-note">Draft: not visible on the published site.</p>{% endif %}
+{{ content | safe }}
+</main>
+<footer class="site-footer">
+  <p>{{ site.title }} · <a href="{{ site.orcid }}">ORCID</a> · Content CC BY 4.0 unless noted · No cookies, no tracking.</p>
+</footer>
+</body>
+</html>

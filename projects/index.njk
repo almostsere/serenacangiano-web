@@ -1,0 +1,11 @@
+---
+layout: base.njk
+title: Projects
+permalink: /projects/
+---
+<h1>Projects</h1>
+<p class="lead">Research projects since 2012: externally funded and commissioned work, followed by proposals and ideas in progress.</p>
+<h2>Funded and commissioned</h2>
+<ul class="cards">{% for item in collections.progetti | byStatus("funded", "commissioned") %}{% include "card.njk" %}{% endfor %}</ul>
+{% set other = collections.progetti | notStatus("funded", "commissioned") %}
+{% if other.length %}<h2>Ideas in progress</h2><ul class="cards">{% for item in other %}{% include "card.njk" %}{% endfor %}</ul>{% endif %}

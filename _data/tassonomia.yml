@@ -1,0 +1,95 @@
+# Tassonomia del sito, derivata dalle sezioni del CV.
+collezioni:
+  _progetti:
+    sezione_cv: Research Funding (+ archivio)
+    url: /projects/
+    type:
+    - funded
+    - commissioned
+    - in-review
+    - not-funded
+    - self-initiated
+    nota: il campo si chiama status
+  _pubblicazioni:
+    sezione_cv: Selected Publications
+    url: /publications/
+    type:
+    - book
+    - journal-article
+    - conference-paper
+    - book-chapter
+    - report
+  _mostre:
+    sezione_cv: Exhibitions, Curatorial & Public Programmes
+    url: /public/
+    type:
+    - exhibition
+    - workshop
+  _talk:
+    sezione_cv: Selected Talks & Keynotes
+    url: /public/
+    type:
+    - keynote
+    - talk
+    - panel
+    - workshop
+    - public-meeting
+  _didattica:
+    sezione_cv: Teaching & Pedagogical Innovation
+    url: /teaching/
+    type:
+    - course
+    - programme-leadership
+    - summer-school
+    - workshop-series
+    - seminar
+    - learning-format
+    - workshop
+    - continuing-education
+    - supervision
+  _prodotti:
+    sezione_cv: 'Teaching: From education to market (+ prototipi)'
+    url: /products/
+    type:
+    - product
+  _ruoli:
+    sezione_cv: Leadership, Networks & Dissemination + Knowledge Transfer
+    url: /about/
+    type:
+    - affiliation
+    - board
+    - reviewer
+    - jury
+    - mentor
+    - program-chair
+    - panel
+    - venture
+    - delegation
+    - role
+  _temi:
+    sezione_cv: Research Themes A–D
+    url: /themes/
+campi_comuni:
+- title
+- type
+- period
+- themes
+- projects
+- role
+- partners
+- place
+- link
+- thumb
+- source
+- published
+- verify
+temi:
+- open-innovation
+- care-health
+- ai-public-space
+- editorial-curatorial
+regole:
+- 'themes: chiavi di _temi, anche più di una'
+- 'projects: slug dei file in _progetti'
+- 'published: false finché verify è true'
+- 'source: da dove viene la voce (CV, archivio, ...)'

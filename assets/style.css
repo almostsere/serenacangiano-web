@@ -1,0 +1,64 @@
+/* Stile provvisorio: struttura leggibile e accessibile.
+   La grafica definitiva verrà dal design system. */
+:root {
+  --ink: #1a1a1a;
+  --muted: #5f5f5f;
+  --line: #dcdcdc;
+  --bg: #fbfaf7;
+  --accent: #2b4bd8;
+  --draft: #fff3cd;
+  --measure: 44rem;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #ececec; --muted: #a8a8a8; --line: #3a3a3a; --bg: #141414; --accent: #8ea2ff; --draft: #4a3f12; }
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); line-height: 1.55; }
+a { color: var(--accent); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.site-header, main, .site-footer { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem; }
+.site-header { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; padding-top: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.site-name { font-weight: 700; color: var(--ink); text-decoration: none; font-size: 1.1rem; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
+.site-header nav a { color: var(--ink); text-decoration: none; }
+.site-header nav a[aria-current="page"], .site-header nav a:hover { text-decoration: underline; }
+main { padding-top: 2rem; padding-bottom: 4rem; }
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; padding-top: 1rem; padding-bottom: 2rem; }
+
+h1 { font-size: 2.1rem; line-height: 1.15; margin: 0 0 1rem; max-width: var(--measure); }
+h2 { font-size: 1.25rem; margin: 2.5rem 0 0.75rem; }
+.lead { font-size: 1.15rem; max-width: var(--measure); }
+.body { max-width: var(--measure); }
+.kicker { color: var(--muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 0.5rem; }
+.note { color: var(--muted); max-width: var(--measure); }
+
+.narrative { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; margin-top: 2rem; }
+.block { display: block; padding: 1.1rem 1.2rem; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); text-decoration: none; }
+.block:hover { border-color: var(--accent); }
+.block h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.block p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+.cards { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.card a { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.1rem 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.card a:hover .card-title { text-decoration: underline; }
+.card-period { color: var(--muted); font-variant-numeric: tabular-nums; grid-row: span 2; }
+.card-title { font-weight: 600; }
+.card-meta { color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 36rem) { .card a { grid-template-columns: 1fr; } .card-period { grid-row: auto; } }
+
+.facts { display: grid; grid-template-columns: 8rem 1fr; gap: 0.3rem 1rem; max-width: var(--measure); margin: 1.5rem 0; padding: 1rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+.box { max-width: var(--measure); padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); margin: 1.5rem 0; }
+.box h2 { margin-top: 0; font-size: 1rem; }
+.relations { margin-top: 2.5rem; max-width: var(--measure); }
+.keywords { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.keywords a { font-size: 0.8rem; border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.6rem; text-decoration: none; }
+.cite summary { cursor: pointer; color: var(--accent); }
+.count { color: var(--muted); font-weight: 400; font-size: 0.9rem; }
+ul.plain { padding-left: 1.1rem; max-width: var(--measure); }
+.draft-note { background: var(--draft); padding: 0.5rem 0.8rem; border-radius: 4px; }

@@ -1,0 +1,8 @@
+# Vocabolario dei temi: ogni contenuto usa solo queste chiavi in `topics`.
+digital-autonomies:  { en: Digital autonomies,  de: Digitale Autonomien }
+open-source:         { en: Open source,         de: Open Source }
+fabrication:         { en: Digital fabrication, de: Digitale Fabrikation }
+co-creation:         { en: Co-creation,         de: Co-Creation }
+local-ai:            { en: Local and sovereign AI, de: Lokale und souveräne KI }
+design-education:    { en: Design education,    de: Designbildung }
+open-hardware:       { en: Open hardware,       de: Open Hardware }
