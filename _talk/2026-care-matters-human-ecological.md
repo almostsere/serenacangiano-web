@@ -8,6 +8,11 @@ keywords: [health-and-care, curation-and-exhibitions]
 projects: []
 role: speaker
 partners: []
+city: Basel
+country: Switzerland
+context: Mesh Festival Basel
+organiser: metaLAB (at) Basel
+when: October 2026
 place: Panel, Care Matters in Human-Ecological Infrastructures autumn school, Mesh Festival, with metaLAB (at) Basel — 2026
 link: ''
 thumb: ''

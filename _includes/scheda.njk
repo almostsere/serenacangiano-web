@@ -15,12 +15,13 @@ layout: base.njk
     {% set pp = partners | clean %}{% if pp and pp.length %}<dt>Partners</dt><dd>{{ pp | join(", ") }}</dd>{% endif %}
     {% if doi %}<dt>DOI</dt><dd><a href="{{ doi }}">{{ doi | replace("https://doi.org/", "") }}</a>{% if open_access %} · Open access{% endif %}</dd>{% endif %}
     {% if link | clean %}<dt>Link</dt><dd><a href="{{ link }}">{{ link | replace("https://", "") }}</a></dd>{% endif %}
+    {% if pdf | clean %}<dt>PDF</dt><dd><a href="{{ pdf }}" download>Download PDF</a></dd>{% endif %}
   </dl>
   <div class="body">
 {{ content | safe }}
   </div>
   {% if citation %}
-  <details class="cite"><summary>Cite</summary><p>{{ citation }}</p></details>
+  <details class="cite"><summary>Cite</summary><p>{{ citation | clean | md | safe }}</p></details>
   {% endif %}
   <aside class="relations">
     {% set themeItems = collections.temi | bySlug(themes) %}

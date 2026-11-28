@@ -1,20 +1,56 @@
 ---
 layout: base.njk
 permalink: /
+bodyClass: home
 ---
-<section class="intro">
-  <h1>{{ site.title }}</h1>
-  <p class="lead">{{ home.positioning | clean | md | safe }}</p>
-</section>
-<section class="narrative">
-  {% for block in home.narrative %}
-  <a class="block" href="{{ block.link }}">
-    <h2>{{ block.title }}</h2>
-    <p>{{ block.text | clean | md | safe }}</p>
-  </a>
+<h1 class="visually-hidden">{{ site.title }}</h1>
+{% set cats = ["progetti", "pubblicazioni", "talk", "mostre", "didattica", "ruoli", "prodotti"] %}
+<section id="index" class="index-wrap index-home">
+<div class="filters" role="toolbar" aria-label="Filter the list">
+  <button type="button" data-filter="all" aria-pressed="true">All</button>
+  {% for c in cats %}<button type="button" data-filter="{{ c }}" aria-pressed="false">{{ c | collectionLabel }}</button>{% endfor %}
+  <label class="search"><span class="visually-hidden">Search</span><input type="search" placeholder="Search" id="q"></label>
+  <button type="button" class="kw-active" hidden></button>
+</div>
+<table class="index">
+  <thead><tr><th scope="col">Title</th><th scope="col">Type</th><th scope="col" class="yr">Year</th></tr></thead>
+  <tbody>
+  {% for item in collections.schede | newest %}
+    <tr data-cat="{{ item.data.collection_name }}" data-kw=" {{ item.data.keywords | kwlist }} ">
+      <td class="t"><a href="{{ item.url }}">{{ item.data.title | clean }}</a></td>
+      <td class="ty">{{ item.data.collection_name | collectionLabel }}{% if item.data.type %} · {{ item.data.type | label }}{% endif %}</td>
+      <td class="yr">{{ item.data.period | year }}</td>
+    </tr>
   {% endfor %}
+  </tbody>
+</table>
+<p class="empty" hidden>Nothing matches.</p>
+
 </section>
-{% set feat = collections.progetti | featured %}
-{% if feat.length %}
-<section><h2>Selected projects</h2><ul class="cards">{% for item in feat %}{% include "card.njk" %}{% endfor %}</ul></section>
-{% endif %}
+<script>
+(() => {
+  // ---- Indice: categoria, ricerca, parola chiave
+  const rows = [...document.querySelectorAll(".index tbody tr")];
+  const btns = [...document.querySelectorAll(".filters button[data-filter]")];
+  const q = document.getElementById("q"), empty = document.querySelector(".empty"), kwBtn = document.querySelector(".kw-active");
+  let cat = "all", kw = null;
+  const apply = () => {
+    const s = q.value.trim().toLowerCase(); let n = 0;
+    rows.forEach(r => {
+      const ok = (cat === "all" || r.dataset.cat === cat) && (!kw || r.dataset.kw.includes(` ${kw} `)) && (!s || r.textContent.toLowerCase().includes(s));
+      r.hidden = !ok; n += ok;
+    });
+    empty.hidden = n > 0;
+  };
+  btns.forEach(b => b.addEventListener("click", () => { cat = b.dataset.filter; btns.forEach(x => x.setAttribute("aria-pressed", x === b)); apply(); }));
+  q.addEventListener("input", apply);
+
+  // Tutta la riga porta alla scheda
+  rows.forEach(r => r.addEventListener("click", e => { if (e.target.closest("a")) return; const a = r.querySelector("a"); (e.metaKey || e.ctrlKey) ? open(a.href) : (location.href = a.href); }));
+
+  // Parola chiave dall'indirizzo (?kw=...), usata dalla pagina dei temi nel tempo
+  const p = new URLSearchParams(location.search).get("kw");
+  if (p) { kw = p; kwBtn.hidden = false; kwBtn.textContent = p.replace(/-/g, " ") + " ×"; apply(); }
+  kwBtn.addEventListener("click", () => { kw = null; kwBtn.hidden = true; history.replaceState(null, "", location.pathname); apply(); });
+})();
+</script>

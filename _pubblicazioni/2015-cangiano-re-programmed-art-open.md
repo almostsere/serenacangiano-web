@@ -15,6 +15,6 @@ authors: Cangiano, S., Fornari, D., & Seratoni, A
 venue: ''
 doi: ''
 open_access: false
-citation: 'Cangiano, S., Fornari, D., & Seratoni, A. (Eds.). (2015). *Re-programmed art: an open manifesto*. Johan&Levi, Monza.'
+citation: 'Cangiano, S., Fornari, D., & Seratoni, A. (Eds.). (2015). *Re-programmed art: An open manifesto*. Johan & Levi.'
 ---
 Abstract: [da scrivere]

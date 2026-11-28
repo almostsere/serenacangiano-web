@@ -71,3 +71,17 @@ Campi comuni a tutte le schede: `title`, `type`, `period`, `themes`, `projects`,
 - Le schede con `[DA VERIFICARE]` hanno `published: false` finché non sono chiuse.
 
 Employment & Education restano dati (`_data/cv.yml`), non schede.
+
+## Validazioni (segni a matita)
+
+Nel pannello laterale di ogni voce, la sezione **Validation** raccoglie brevi note di chi ha lavorato
+o partecipato con me, mostrate come segni a matita (font Reenie Beanie, SIL OFL).
+
+- Chi vuole lasciare un segno clicca **Sign this**: si apre su GitHub il modulo
+  `.github/ISSUE_TEMPLATE/validation.yml`, con la voce già compilata. Serve un account GitHub.
+- Le issue arrivano con l'etichetta `validation`. Dopo averle lette, aggiungo l'etichetta **`validated`**:
+  solo queste compaiono sul sito. Per toglierne una, rimuovo l'etichetta.
+- Il workflow `deploy.yml` ricostruisce il sito quando un'etichetta viene aggiunta o tolta;
+  `_data/validations.js` legge le issue approvate dall'API di GitHub.
+- Da creare una volta nel repository: le etichette `validation` e `validated`.
+- Anteprima locale con dati finti: `VALIDATION_SAMPLE=percorso/esempio.json npx @11ty/eleventy`.

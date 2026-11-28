@@ -1,10 +1,10 @@
 ---
 title: Adventures in Data Visualization
 type: workshop
-period: '2016'
+period: 2014–2016
 themes: []
 projects: []
-role: ''
+role: Coordinator and organiser
 partners: []
 place: ''
 link: ''

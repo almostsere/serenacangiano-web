@@ -14,6 +14,6 @@ authors: Cangiano, S., & Mela, A
 venue: ''
 doi: https://doi.org/10.5281/zenodo.18186387
 open_access: true
-citation: 'Cangiano, S., & Mela, A. (Eds.). (2025). *Intimate Agents: Multimodal Experience Design in Products*. SUPSI, Lugano. DOI: 10.5281/zenodo.18186387. Open Access.'
+citation: 'Cangiano, S., & Mela, A. (Eds.). (2025). *Intimate agents: Multimodal experience design in products*. SUPSI. https://doi.org/10.5281/zenodo.18186387'
 ---
 Abstract: [da scrivere]

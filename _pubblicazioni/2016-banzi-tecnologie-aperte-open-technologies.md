@@ -15,6 +15,6 @@ authors: Banzi, M., Cangiano, S., & Fornari, D
 venue: ''
 doi: ''
 open_access: false
-citation: Banzi, M., Cangiano, S., & Fornari, D. (Eds.). (2016). *Tecnologie aperte / Open Technologies*. Special issue of Progetto Grafico, 30.
+citation: 'Banzi, M., Cangiano, S., & Fornari, D. (Eds.). (2016). Tecnologie aperte / Open technologies [Special issue]. *Progetto Grafico*, *30*.'
 ---
 Abstract: [da scrivere]

@@ -6,9 +6,13 @@ themes:
 - editorial-curatorial
 keywords: [programmed-art, curation-and-exhibitions]
 projects: []
-role: '[DA COMPLETARE: curatrice / co-curatrice / espositrice]'
+role: Curator and moderator
 partners: []
 place: Turin (2019)
+city: Turin
+country: Italy
+organiser: TODO
+format: '[DA COMPLETARE: mostra e incontro pubblico]'
 link: ''
 thumb: ''
 source: CV

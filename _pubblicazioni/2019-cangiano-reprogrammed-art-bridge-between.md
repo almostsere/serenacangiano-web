@@ -16,6 +16,6 @@ authors: Cangiano, S., Fornari, D., & Seratoni, A
 venue: Art Hack Practice
 doi: ''
 open_access: false
-citation: Cangiano, S., Fornari, D., & Seratoni, A. (2019). Reprogrammed Art, a Bridge Between the History of Interactive Art and the Maker Culture. In *Art Hack Practice*. Routledge, pp. 31–39.
+citation: 'Cangiano, S., Fornari, D., & Seratoni, A. (2019). Reprogrammed art: A bridge between the history of interactive art and the maker culture. In V. Bradbury & S. O’Hara (Eds.), *Art hack practice: Critical intersections of art, innovation and the maker movement* (pp. 31–39). Routledge.'
 ---
 Abstract: [da scrivere]

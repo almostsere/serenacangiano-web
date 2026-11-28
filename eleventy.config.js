@@ -86,6 +86,54 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("notStatus", (items, ...st) => (items || []).filter((i) => !st.includes(i.data.status)));
   eleventyConfig.addFilter("bySlug", (items, slugs) => (items || []).filter((i) => (slugs || []).includes(i.page.fileSlug)));
   eleventyConfig.addFilter("featured", (items) => (items || []).filter((i) => i.data.featured));
+  eleventyConfig.addFilter("newest", (items) =>
+    [...(items || [])].sort((a, b) => startYear(b.data.period) - startYear(a.data.period) || String(a.data.title).localeCompare(String(b.data.title))));
+  eleventyConfig.addFilter("year", (p) => { const m = String(p ?? "").match(/(19|20)\d\d/g); return m ? (m.length > 1 && m[m.length-1] !== m[0] ? `${m[0]}–${m[m.length-1]}` : m[0]) : ""; });
+  eleventyConfig.addFilter("partners", (items) => {
+    const seen = new Map();
+    for (const i of items || []) for (const p of arr(i.data.partners)) {
+      if (hasPlaceholder(p)) continue;
+      const name = String(p).split(/\s*[(,]/)[0].trim();
+      if (name && !seen.has(name.toLowerCase())) seen.set(name.toLowerCase(), name);
+    }
+    return [...seen.values()].sort((a, b) => a.localeCompare(b));
+  });
+  // Analisi tematica: per ogni parola chiave, quante schede e in quali anni.
+  eleventyConfig.addFilter("kwStats", (items, vocab) => {
+    const kws = {}, years = {};
+    for (const i of items || []) {
+      const y = startYear(i.data.period);
+      if (!y) continue;
+      years[y] = (years[y] || 0) + 1;
+      for (const k of arr(i.data.keywords).filter((x) => typeof x === "string")) {
+        const e = (kws[k] ||= { key: k, label: vocab?.[k]?.label_en || String(k).replace(/-/g, " "), count: 0, years: {} });
+        e.count++; e.years[y] = (e.years[y] || 0) + 1;
+      }
+    }
+    const list = Object.values(kws).map((e) => {
+      const ys = Object.keys(e.years).map(Number);
+      const sum = ys.reduce((a, y) => a + y * e.years[y], 0);
+      const all = ys.sort((a, b) => a - b).flatMap((y) => Array(e.years[y]).fill(y));
+      return { ...e, first: ys[0], last: ys[ys.length - 1], mean: sum / e.count, median: all[Math.floor(all.length / 2)] };
+    }).sort((a, b) => a.median - b.median || a.mean - b.mean);
+    const ys = Object.keys(years).map(Number);
+    const from = Math.min(...ys), to = Math.max(...ys);
+    const range = Array.from({ length: to - from + 1 }, (_, i) => from + i);
+    const maxKw = Math.max(...list.map((k) => k.count));
+    const maxCell = Math.max(...list.flatMap((k) => Object.values(k.years)));
+    const maxYear = Math.max(...Object.values(years));
+    return { keywords: list, years, from, to, range, maxKw, maxCell, maxYear };
+  });
+  eleventyConfig.addFilter("kwlist", (v) => (Array.isArray(v) ? v.filter((x) => typeof x === "string").join(" ") : ""));
+  // Prima frase/i del testo di una scheda, senza markup e segnaposto (per l'anteprima).
+  eleventyConfig.addFilter("excerpt", (html, n = 220) => {
+    let t = String(html || "").split("<!--more-->")[0].replace(/<[^>]+>/g, " ");
+    t = t.replace(/\[(?:DA COMPLETARE|DA VERIFICARE|da scrivere|da completare)[^\]]*\]/g, "").replace(/\s+/g, " ").trim();
+    t = t.replace(/^(abstract|summary)\s*:?\s*/i, "");
+    if (t.length < 25) return "";
+    return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + "…" : t;
+  });
+  eleventyConfig.addFilter("list", (v) => arr(v).filter((x) => typeof x === "string" && x.trim() && !hasPlaceholder(x)));
   eleventyConfig.addFilter("limit", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("label", (key) => String(key || "").replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase()));
   eleventyConfig.addFilter("collectionLabel", (name) => COLLECTIONS[name]?.label || name);

@@ -15,6 +15,6 @@ authors: Cangiano, S., & Romano, Z
 venue: ''
 doi: https://doi.org/10.5281/zenodo.7842751
 open_access: false
-citation: 'Cangiano, S., & Romano, Z. (2017). *Digital Social Innovation Toolkit*. DOI: 10.5281/zenodo.7842751.'
+citation: 'Cangiano, S., & Romano, Z. (2017). *Digital social innovation toolkit*. DSI4EU. https://doi.org/10.5281/zenodo.7842751'
 ---
 Abstract: [da scrivere]

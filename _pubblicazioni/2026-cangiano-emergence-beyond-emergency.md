@@ -15,6 +15,6 @@ authors: Cangiano, S
 venue: ''
 doi: ''
 open_access: false
-citation: Cangiano, S. (Ed., in press, Dec. 2026). *Emergence beyond Emergency*. Baltan Laboratories. [DA VERIFICARE DOI/OA]
+citation: 'Cangiano, S. (Ed.). (in press). *Emergence beyond emergency*. Baltan Laboratories.'
 ---
 Abstract: [da scrivere]

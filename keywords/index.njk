@@ -5,7 +5,7 @@ permalink: /keywords/
 ---
 <h1>Keywords</h1>
 <p class="lead">All work grouped by keyword. A working view to see how topics cluster across projects, teaching, publications and public programmes.</p>
-{% for key, info in keywords.keywords %}
+{% for key, info in vocabolario.keywords %}
   {% set items = collections.schede | byKeyword(key) %}
   {% if items.length %}
   <section id="{{ key }}">

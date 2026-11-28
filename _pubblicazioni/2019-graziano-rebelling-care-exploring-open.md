@@ -15,6 +15,6 @@ authors: Graziano, V., Romano, L., Cangiano, S., & Fragnito, S
 venue: ''
 doi: https://doi.org/10.17613/X0NE-6T36
 open_access: true
-citation: 'Graziano, V., Romano, L., Cangiano, S., & Fragnito, S. (Eds.). (2019). *Rebelling with Care: Exploring open technologies for commoning healthcare*. WeMake, Milan. DOI: 10.17613/X0NE-6T36. Open Access.'
+citation: 'Graziano, V., Romano, Z., Cangiano, S., & Fragnito, M. (Eds.). (2019). *Rebelling with care: Exploring open technologies for commoning healthcare*. WeMake. https://doi.org/10.17613/X0NE-6T36'
 ---
 Abstract: [da scrivere]

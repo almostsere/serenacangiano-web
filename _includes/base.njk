@@ -9,7 +9,7 @@
 <link rel="me" href="{{ site.orcid }}">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"{{ site.orcid }}","name":"{{ site.title }}","url":"{{ site.url }}","jobTitle":"Design researcher","sameAs":{{ site.sameAs | json | safe }}}</script>
 </head>
-<body{% if hidden %} class="is-draft"{% endif %}>
+<body class="{{ bodyClass }}{% if hidden %} is-draft{% endif %}">
 <header class="site-header">
   <a class="site-name" href="/">{{ site.title }}</a>
   <nav>
